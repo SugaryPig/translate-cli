@@ -6,6 +6,7 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
+  "type": "module",
   "keywords": [],
   "author": "",
   "license": "ISC",
@@ -15,7 +16,8 @@
   },
   "dependencies": {
     "commander": "^14.0.2",
-    "inquirer": "^13.1.0"
+    "inquirer": "^13.1.0",
+    "translate": "^3.0.1"
   },
   "entry": "src/index.ts"
 }

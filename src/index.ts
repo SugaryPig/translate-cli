@@ -1,3 +1,6 @@
 #! /usr/entry/env node
 
-console.log('Hello')
+import { toTranslate } from './translate/index.ts'
+
+toTranslate('World',{to: 'ar'})
+
